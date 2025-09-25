@@ -1,0 +1,21 @@
+target_columns:
+- Phone
+- Sales Order Number
+- Date of Order
+- Customer No#
+- Item_Code
+- Item Description
+- Quantity
+- 'Item: Sales Price'
+- Ship_FirstName
+- Ship_Last Name
+- Ship_Addressee
+- Ship_Address Line 1
+- Ship_Address Line 2
+- Ship_City
+- Ship_State
+- Ship_Postcode
+- Ship_Country
+- Ship_Delivery Instructions
+- Despatch_Method
+aliases: {}
